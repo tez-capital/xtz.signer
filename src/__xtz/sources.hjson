@@ -26,9 +26,9 @@
 			version: "25.3"
 		}
 		tezsign: {
-			sha256: 44e2455ad2ea15b3e7066b9d630053d0851dafe68f02126366aab18999cd0dc5
-			url: https://github.com/tez-capital/tezsign/releases/download/release-202610041210/tezsign-host-macos-arm64
-			version: release-202610041210
+			sha256: 5c50dfc16d9b52b26634f17395e0669a6233cddc41a3954be3297f9207a31542
+			url: https://github.com/tez-capital/tezsign/releases/download/release-202610201813/tezsign-host-macos-arm64
+			version: release-202610201813
 		}
 	}
 	linux-arm64: {
@@ -39,11 +39,11 @@
 		}
 		client: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/arm64-octez-client
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/arm64-octez-client
 			}
-			sha256: 52247317d1a2db802132a13264a599852028f1eb007f7104427f1c16f782c395
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/arm64/octez-client
-			version: "25.3"
+			sha256: 243e69db78fdb1896d557d9595315fa6f1d19deaffe461698bf8d1d4b5926d07
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/arm64/octez-client
+			version: "26.0"
 		}
 		prism: {
 			sha256: 4b8b51bc6bf7a4de3938a1aa36e4d6bc07dcceebe9de5052ad1d2f158ba550b3
@@ -52,16 +52,16 @@
 		}
 		signer: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/arm64-octez-signer
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/arm64-octez-signer
 			}
-			sha256: 1d788efe735efe869f90b41b7fa5d69b4c6ff31b972990a4e04b9b9247b3f8c1
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/arm64/octez-signer
-			version: "25.3"
+			sha256: e71865a5484c0341ec75f67aa795debf6de828eadd74217519aa79b424da2980
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/arm64/octez-signer
+			version: "26.0"
 		}
 		tezsign: {
-			sha256: 522f95c4363bf3ad2d8bb3ada2827efedad40e7e5c66181da1a669af282ff1f8
-			url: https://github.com/tez-capital/tezsign/releases/download/release-202610041210/tezsign-host-linux-arm64
-			version: release-202610041210
+			sha256: e19b761b2c86a1ca71d5799e78645473373a912be56610c3583f879341a521d5
+			url: https://github.com/tez-capital/tezsign/releases/download/release-202610201813/tezsign-host-linux-arm64
+			version: release-202610201813
 		}
 	}
 	linux-x86_64: {
@@ -72,11 +72,11 @@
 		}
 		client: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/x86_64-octez-client
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/x86_64-octez-client
 			}
-			sha256: 2e03901db6e0eab373e16ecf1d37055f6adf8a300a3cbed449eb61e45a511b63
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/x86_64/octez-client
-			version: "25.3"
+			sha256: 508a2c7dfa12ab6f09e790ee8e8130909e9780bd402f944f59de34b6f9a27b38
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/x86_64/octez-client
+			version: "26.0"
 		}
 		prism: {
 			sha256: 184e10f55a2b5de60a26682207325d3b0addfcce5e02f328be37272013dd2445
@@ -85,16 +85,16 @@
 		}
 		signer: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/x86_64-octez-signer
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/x86_64-octez-signer
 			}
-			sha256: 044fa25486387f3edf28106b8b6c6570e6f288bdc7f57f3038908a6d6e38d245
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/x86_64/octez-signer
-			version: "25.3"
+			sha256: 116455bddf9d17c84bd16c72a1bfe1285d913f06ba11019c74510197be66a81c
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/x86_64/octez-signer
+			version: "26.0"
 		}
 		tezsign: {
-			sha256: 5e3b52b7ab5cc85f4781d2be5b0192bc838641bf6a7d8ca13a87e11740ee7343
-			url: https://github.com/tez-capital/tezsign/releases/download/release-202610041210/tezsign-host-linux-amd64
-			version: release-202610041210
+			sha256: 52d0eb08daef0c6065ab17801b6ea8d2aaee057f2d46aa1039be4d6c59edcdc7
+			url: https://github.com/tez-capital/tezsign/releases/download/release-202610201813/tezsign-host-linux-amd64
+			version: release-202610201813
 		}
 	}
 }
