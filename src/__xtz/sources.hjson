@@ -11,9 +11,9 @@
 			version: 0.1.0
 		}
 		client: {
-			sha256: f6f81a1cb51d085775dd49a0b2c958551c1b3cf2048cb1cbbcace13278e58ee5
-			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v25.3-2026-10-20_09-39/octez-client
-			version: "25.3"
+			sha256: 1d4fd8260726a79e4cf7c3044cf9ad5efd06dc0640b085917e56b8ed0b802370
+			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v26.0-2026-11-30_12-52/octez-client
+			version: "26.0"
 		}
 		prism: {
 			sha256: a9352724d479fcdce5eccc63b340cc3c82ccebd50c5e25bc9627da3b9898feaa
@@ -21,9 +21,9 @@
 			version: 0.4.7
 		}
 		signer: {
-			sha256: 4a858e621b6c6e8860dbe014493567abbfbd482b879cf01f4c7fc7376e6e1d7c
-			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v25.3-2026-10-20_09-39/octez-signer
-			version: "25.3"
+			sha256: fe7c8a75f82d7223795107b9edc75f62e9faf8c2fef9f3bd541cd0e00ff9225d
+			url: https://github.com/tez-capital/tezos-macos-pipeline/releases/download/octez-v26.0-2026-11-30_12-52/octez-signer
+			version: "26.0"
 		}
 		tezsign: {
 			sha256: 5c50dfc16d9b52b26634f17395e0669a6233cddc41a3954be3297f9207a31542
